@@ -15,12 +15,12 @@ If you are completely new to Space Station 14's codebase, it is suggested that y
     - [Setting up a Development Environment](https://docs.spacestation14.com/en/general-development/setup/setting-up-a-development-environment.html)
 2. [STARLIGHT's developer guides](https://docs.starlight.network/doc/developer-guides-Hf0UsFaugc)
 
-**If you ever have any questions, feel free to ask in the Gear Station discord.**
+**If you ever have any questions, feel free to ask in the Gear Station Discord.**
 
 ## Code Conventions
 This section is a brief summary of [STARLIGHT](https://docs.starlight.network/doc/codebase-conventions-j8BI5H4vDy) and [Wizden's](https://docs.spacestation14.com/en/general-development/codebase-info/conventions.html) codebase conventions. Make sure to give them a read as well.
 
-Gear is focused on being accessible for anyone to learn, so quality may not be as rigorously enforced as other forks. This does not mean you can PR anything, however. 
+Gear is focused on being accessible for anyone to learn, so quality may not be as rigorously enforced as in other forks. This does not mean you can PR anything, however. 
 
 0. Licensing
     - All code must be licensed under the MIT license.
@@ -41,7 +41,7 @@ Gear is focused on being accessible for anyone to learn, so quality may not be a
 
 
 ## PR Guidelines
-### For contributors
+### For contributors:
 1. Follow the format:
     - Do not add new sections to the format.
     - Include media if possible.
@@ -56,8 +56,7 @@ Gear is focused on being accessible for anyone to learn, so quality may not be a
 5. PR Comments
     - Anyone is allowed to comment on Pull Requests.
 
-
-### For maintainers
+### For maintainers:
 1. Don't self merge
     - Have another pair of eyes review your PR.
     - Hotfixes are exempt from this.
