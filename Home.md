@@ -2,4 +2,4 @@
 
 work in progress
 
-[Contribution Guidelines](Contribution.md)
+[Contribution Guidelines](https://github.com/gear-station/Gear-Station/wiki/Contribution)
